@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","99","test_drivers_list[/api/drivers/invalid-400]","Lessons.Lesson_18.test_dir1","Thu Feb 27 18:02:35 MSK 2025","passed","Thu Feb 27 18:02:35 MSK 2025","","test_pytest","",""
+"","71","test_drivers_list[/api/drivers/list-200]","Lessons.Lesson_18.test_dir1","Thu Feb 27 18:02:35 MSK 2025","passed","Thu Feb 27 18:02:35 MSK 2025","","test_pytest","",""
+"","69","test_create_driver","Lessons.Lesson_18.test_dir2","Thu Feb 27 18:02:35 MSK 2025","failed","Thu Feb 27 18:02:35 MSK 2025","","test_pytest2","",""
